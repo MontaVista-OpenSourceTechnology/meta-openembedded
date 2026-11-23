@@ -14,6 +14,7 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=b234ee4d69f5fce4486a80fdaf4a4263"
 
 SRCREV ?= "ee575fd19429ec6dc24b49f2ce3822b4a01f57de"
 
+PR .= ".1"
 SRC_URI = "git://github.com/open-iscsi/open-iscsi;branch=master;protocol=https \
            file://0001-Makefile-Do-not-set-Werror.patch \
            file://initd.debian \
@@ -22,6 +23,8 @@ SRC_URI = "git://github.com/open-iscsi/open-iscsi;branch=master;protocol=https \
            file://iscsi-initiator.service \
            file://iscsi-initiator-targets.service \
            file://set_initiatorname \
+           file://CVE-2026-44943.patch \
+           file://CVE-2026-44944.patch \
            "
 S = "${WORKDIR}/git"
 
