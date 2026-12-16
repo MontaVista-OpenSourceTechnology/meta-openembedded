@@ -16,20 +16,6 @@ SRC_URI = "${APACHE_MIRROR}/httpd/httpd-${PV}.tar.bz2 \
            file://0007-apache2-allow-to-disable-selinux-support.patch \
            file://0008-Fix-perl-install-directory-to-usr-bin.patch \
            file://0009-support-apxs.in-force-destdir-to-be-empty-string.patch \
-           file://0001-CVE-2025-58098.patch \
-           file://0001-CVE-2025-65082.patch \
-           file://0001-CVE-2025-66200.patch \
-           file://CVE-2025-55753.patch \
-           file://CVE-2026-29168.patch \
-           file://CVE-2026-29169.patch \
-           file://CVE-2026-34032.patch \
-           file://CVE-2026-34059.patch \
-           file://CVE-2026-33007.patch \
-           file://CVE-2026-33523.patch \
-           file://CVE-2026-49975.patch \
-           file://CVE-2026-23918.patch \
-           file://CVE-2026-28780.patch \
-           file://CVE-2026-34355.patch \
           "
 
 SRC_URI:append:class-target = " \
@@ -41,7 +27,7 @@ SRC_URI:append:class-target = " \
            "
 
 LIC_FILES_CHKSUM = "file://LICENSE;md5=bddeddfac80b2c9a882241d008bb41c3"
-SRC_URI[sha256sum] = "120b35a2ebf264f277e20f9a94f870f2063342fbff0861404660d7dd0ab1ac29"
+SRC_URI[sha256sum] = "da1f6afbe82a8f4425a0b1990c7faf1f8dc0432e12ed540680c6d9054ec37051"
 
 S = "${WORKDIR}/httpd-${PV}"
 
